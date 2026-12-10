@@ -12,7 +12,7 @@ The selected activities demonstrate the importance of understanding AI from both
 
 | Notebook | Assessment Criterion | What you will find |
 |---|---|---|
-| [01_machine_learning.ipynb](01_machine_learning_Complete.ipynb) | Understanding of Machine Learning | Dataset exploration, machine learning models, classification and the representation of images as numerical data. |
+| [01_machine_learning.ipynb](Understanding_Machine_Learning_Complete.ipynb) | Understanding of Machine Learning | Dataset exploration, machine learning models, classification and the representation of images as numerical data. |
 | [02_critical_reflection_on_AI.ipynb](02_critical_reflection_on_AI_Revised.ipynb) | Critical Reflection on AI | Language model predictions, algorithmic bias, ethical considerations and the design of a creative AI museum application. |
 | [03_programming_concepts.ipynb](03_programming_concepts_Revised.ipynb) | Understanding of Programming Concepts | Fundamental Python concepts, algorithms, pseudocode, literary text analysis and an exploration of the Wayback Machine. |
 
