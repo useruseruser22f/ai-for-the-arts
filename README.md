@@ -20,7 +20,7 @@ Each notebook contains practical examples, explanations, visualisations, critica
 
 ## Media, Data and Attributions
 
-- **picture1.jpg:** Image used for the exploration of media as numerical data. [Insert source and licensing information.]
+- **picture1.jpg:** Image used for the exploration of media as numerical data
 - **Iris, Wine and Digits datasets:** Built-in datasets provided through [Scikit-learn](https://scikit-learn.org/stable/datasets/toy_dataset.html).
 - **Sonnet 18:** William Shakespeare. Original literary text in the public domain.
 - **Wayback Machine:** [Internet Archive](https://archive.org/), explored in relation to digital preservation and web archiving.
